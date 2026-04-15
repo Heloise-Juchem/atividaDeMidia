@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Papel & Arte | Papelaria Boutique</title>
+    <style>
+        /* --- Configurações Globais --- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f9f6f2;
+            color: #4a4a4a;
+            line-height: 1.6;
+        }
+
+        /* --- Cabeçalho --- */
+        header {
+            background-color: #fff;
+            padding: 1.5rem;
+            text-align: center;
+            border-bottom: 2px solid #e0d5c1;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        header h1 {
+            color: #d4a373;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        nav {
+            margin-top: 1rem;
+        }
+
+        nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: #6b705c;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #d4a373;
+        }
+
+        /* --- Hero Section --- */
+        .hero {
+            background-color: #faedcd;
+            padding: 4rem 2rem;
+            text-align: center;
+            border-bottom: 1px solid #e0d5c1;
+        }
+
+        .hero h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        /* --- Grade de Produtos --- */
+        .container {
+            max-width: 1100px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr); /* 3 colunas no desktop */
+            gap: 2rem;
+        }
+
+        .product-card {
+            background: #fff;
+            padding: 1.5rem;
+            border-radius: 8px;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            transition: transform 0.3s;
+        }
+
+        .product-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .product-card img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 4px;
+            margin-bottom: 1rem;
+        }
+
+        .product-card h3 {
+            margin-bottom: 0.5rem;
+            color: #6b705c;
+        }
+
+        .price {
+            display: block;
+            font-weight: bold;
+            color: #d4a373;
+            margin-bottom: 1rem;
+        }
+
+        .btn-buy {
+            background-color: #d4a373;
+            color: white;
+            padding: 0.8rem 1.5rem;
+            border: none;
+            border-radius: 20px;
+            cursor: pointer;
+            text-transform: uppercase;
+            font-size: 0.8rem;
+        }
+
+        /* --- Rodapé --- */
+        footer {
+            background-color: #6b705c;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 3rem;
+        }
+
+        /* --- MEDIA QUERIES (Responsividade) ---
+        */
+
+        /* Tablets (até 992px) */
+        @media (max-width: 992px) {
+            .product-grid {
+                grid-template-columns: repeat(2, 1fr); /* 2 colunas */
+            }
+        }
+
+        /* Smartphones (até 600px) */
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 1.5rem;
+            }
+
+            nav a {
+                display: block;
+                margin: 10px 0;
+            }
+
+            .hero h2 {
+                font-size: 1.8rem;
+            }
+
+            .product-grid {
+                grid-template-columns: 1fr; /* 1 coluna (toda a largura) */
+            }
+
+            .hero {
+                padding: 2rem 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>PAPEL & ARTE</h1>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Produtos</a>
+            <a href="#">Sobre</a>
+            <a href="#">Contato</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h2>Organize sua rotina com leveza.</h2>
+        <p>Cadernos artesanais, planners e itens de escrita selecionados.</p>
+    </section>
+
+    <div class="container">
+        <main class="product-grid">
+            <article class="product-card">
+                <img src="https://via.placeholder.com/250x250?text=Planner+2024" alt="Planner 2024">
+                <h3>Planner Diário Floral</h3>
+                <span class="price">R$ 89,90</span>
+                <button class="btn-buy">Adicionar ao Carrinho</button>
+            </article>
+
+            <article class="product-card">
+                <img src="https://via.placeholder.com/250x250?text=Kit+Canetas" alt="Kit de Canetas">
+                <h3>Kit Pastel Brush Pen</h3>
+                <span class="price">R$ 45,00</span>
+                <button class="btn-buy">Adicionar ao Carrinho</button>
+            </article>
+
+            <article class="product-card">
+                <img src="https://via.placeholder.com/250x250?text=Caderno+Pautado" alt="Caderno Pautado">
+                <h3>Caderno de Couro Eco</h3>
+                <span class="price">R$ 62,00</span>
+                <button class="btn-buy">Adicionar ao Carrinho</button>
+            </article>
+
+            <article class="product-card">
+                <img src="https://via.placeholder.com/250x250?text=Washi+Tapes" alt="Washi Tapes">
+                <h3>Set de Washi Tapes Gold</h3>
+                <span class="price">R$ 29,90</span>
+                <button class="btn-buy">Adicionar ao Carrinho</button>
+            </article>
+        </main>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 Papel & Arte - Todos os direitos reservados.</p>
+        <p>Siga-nos: @papel_e_arte</p>
+    </footer>
+
+</body>
+</html
